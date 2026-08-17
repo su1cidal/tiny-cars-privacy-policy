@@ -36,8 +36,11 @@ announcements may show your username and score.
 
 Our online service is hosted at `rabbitsqueak.uk` and its subdomains, currently
 `tinycars.rabbitsqueak.uk`. Cloudflare protects and routes traffic to this
-service and may process technical request data. When you play through Poki,
-Poki processes information under its own policy:
+service and may process technical request data. Tiny Cars also loads Playgama
+Bridge from `bridge.playgama.com`, which may communicate with
+`api.playgama.com` to provide browser/platform integration. Playgama processes
+information under its own policy: <https://playgama.com/confidential>.
+When you play through Poki, Poki processes information under its own policy:
 <https://poki.com/privacy>.
 
 ## Retention
